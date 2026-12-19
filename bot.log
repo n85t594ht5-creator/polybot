@@ -2225,3 +2225,8 @@
 2026-12-19 17:24:27,408 ERROR loop error: 503 Server Error: Service Unavailable for url: https://api.exchange.coinbase.com/products/XRP-USD/candles?granularity=60&start=2026-12-19T17%3A20%3A00Z&end=2026-12-19T17%3A22%3A00Z
 2026-12-19 17:24:28,977 ERROR loop error: 503 Server Error: Service Unavailable for url: https://api.exchange.coinbase.com/products/XRP-USD/candles?granularity=60&start=2026-12-19T17%3A20%3A00Z&end=2026-12-19T17%3A22%3A00Z
 2026-12-19 17:26:16,124 INFO  STATS trades=285 winrate=85% pnl=+4243.56 PF=6.07 bankroll=4343.56
+2026-12-19 17:28:17,062 INFO  STATS trades=285 winrate=85% pnl=+4243.56 PF=6.07 bankroll=4343.56
+2026-12-19 17:30:17,946 INFO  STATS trades=285 winrate=85% pnl=+4243.56 PF=6.07 bankroll=4343.56
+2026-12-19 17:32:18,739 INFO  STATS trades=285 winrate=85% pnl=+4243.56 PF=6.07 bankroll=4343.56
+2026-12-19 17:34:33,064 INFO  STATS trades=285 winrate=85% pnl=+4243.56 PF=6.07 bankroll=4343.56
+2026-12-19 17:36:33,950 INFO  STATS trades=285 winrate=85% pnl=+4243.56 PF=6.07 bankroll=4343.56
